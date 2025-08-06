@@ -3,8 +3,8 @@
 <img src="https://github.com/seanprashad/slackmoji/blob/d10c992536b7064349eac53e1e3af76abebf24b3/emoji/llamas/llama-awesome-gif.gif" align="right">
 
 <p>
-Eu sou um desenvolvedor apaixonado pelas tecnologias Web 🤓🚀<br>
-Atualmente trabalhando com Node MongoDB e React. 😎❤
+Eu sou um desenvolvedor apaixonado pelas tecnologias Web e mobile 🤓🚀<br>
+Atualmente trabalhando com Flutter. 😎❤
 <p>
 <div align="right">
     <img src="https://komarev.com/ghpvc/?username=Jonnathaxd&label=Visualizações+no+perfil&color=blueviolet" width="200px">
@@ -29,6 +29,7 @@ Atualmente trabalhando com Node MongoDB e React. 😎❤
   <img align="center" alt="Git" height="30" width="40"src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
   <img align="center" alt="Mongo" height="30" width="40"src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original-wordmark.svg" />
   <img align="center" alt="Bootstrap" height="30" width="40"src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-plain.svg" />
+  <img align="center" alt="Bootstrap" height="30" width="40"src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-plain.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-plain.svg)" />
   </a>
 </div>
   
