@@ -1,60 +1,66 @@
-# É um prazer ter você por aqui! :)
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=185&section=header&text=Jonnatha%20Correia&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Full%20Stack%20Developer%20%7C%20Mobile%20Engineer%20(Flutter)%20%7C%20Tech%20Instructor&descAlignY=56&descSize=16" width="100%" />
+</div>
 
-<img src="https://github.com/seanprashad/slackmoji/blob/d10c992536b7064349eac53e1e3af76abebf24b3/emoji/llamas/llama-awesome-gif.gif" align="right">
-
-<p>
-Eu sou um desenvolvedor apaixonado pelas tecnologias Web e mobile 🤓🚀<br>
-Atualmente trabalhando com Flutter. 😎❤
-<p>
 <div align="right">
-    <img src="https://komarev.com/ghpvc/?username=Jonnathaxd&label=Visualizações+no+perfil&color=blueviolet" width="200px">
+  <img src="https://komarev.com/ghpvc/?username=Jonnathaxd&label=Visualizações&color=7043e3&style=flat-square" alt="Visualizações no perfil" />
 </div>
+
+### 👋 Sobre mim
+
+Desenvolvedor **Full Stack e Mobile** com 5 anos de experiência construindo aplicações web e aplicativos multiplataforma de ponta a ponta — da arquitetura e segurança do backend até a publicação nas lojas (**App Store** e **Google Play**).
+
+- 🚀 **Atualmente:** Desenvolvedor Full Stack & Engenheiro Mobile na **ProgramadorBr** e instrutor de Flutter no YouTube
+- 📱 **Mobile:** Desenvolvimento multiplataforma com **Flutter & Dart** (integrações nativas iOS/Android, RevenueCat, AdMob, Screen Time API) e explorando **Swift / SwiftUI**
+- ⚙️ **Web & Backend:** Ecossistema **TypeScript**, **React**, **Next.js**, **Node.js**, **Prisma ORM**, **PostgreSQL**, **MongoDB**, **Firebase** e containerização com **Docker**
+- 🛡️ **Foco técnico:** Clean Architecture, APIs REST, microsserviços, processamento assíncrono em nuvem e segurança (JWT, cookies HTTP-only, App Check, Rate Limiting)
+
+---
+
+### 🛠️ Stack Tecnológica
+
+<div align="center">
+
+  **Linguagens**  
+  ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+  ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+  ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+  ![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
+  ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+  ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+  **Mobile, Frontend & Desktop**  
+  ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+  ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+  ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+  ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+  ![Electron](https://img.shields.io/badge/Electron-191970?style=for-the-badge&logo=Electron&logoColor=white)
+  ![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
+
+  **Backend, Bancos de Dados & Cloud**  
+  ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+  ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+  ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+  ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+  ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+  ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+  ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+</div>
+
+---
+
+### 📊 Estatísticas no GitHub
 
 <div align="center">
   <a href="https://github.com/Jonnathaxd">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jonnathaxd&layout=compact&langs_count=7&theme=midnight-purple"/>
+    <img height="170em" src="https://github-readme-stats.vercel.app/api?username=Jonnathaxd&show_icons=true&theme=midnight-purple&include_all_commits=true&count_private=true&hide_border=true" />
   </a>
-  <a href="https://github.com/Jonnathaxd" >
-    <img src="https://github-readme-stats.vercel.app/api?username=Jonnathaxd&show_icons=true&theme=midnight-purple&include_all_commits=true&count_private=true"/>
-  </a>
-
-</div>
-<div style="display: inline_block" align="center"><br>
   <a href="https://github.com/Jonnathaxd">
-  <img align="center" alt="HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img align="center" alt="Node" height="30" width="40"src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" />
-  <img align="center" alt="Git" height="30" width="40"src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
-  <img align="center" alt="Mongo" height="30" width="40"src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original-wordmark.svg" />
-  <img align="center" alt="Bootstrap" height="30" width="40"src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-plain.svg" />
-  <img align="center" alt="Bootstrap" height="30" width="40"src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-plain.svg" />
+    <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jonnathaxd&layout=compact&langs_count=8&theme=midnight-purple&hide_border=true" />
   </a>
 </div>
-  
-  ##
- 
-<div align="center">
 
-<a href="https://www.instagram.com/jonnathacorreia/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-<a href = "mailto:geova_jonnatha@hotmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-<a href="https://www.linkedin.com/in/geova-jonnatha-b7ba08188/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
+---
 
-</div>
-
-<!--
-**Jonnathaxd/Jonnathaxd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🔭 I’m currently working on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 
